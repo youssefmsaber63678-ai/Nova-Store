@@ -1,0 +1,135 @@
+/* Mobile refinements and lightweight entrance motion */
+@keyframes nova-enter{
+  from{
+    opacity:0;
+    transform:translateY(10px)}
+  to{
+    opacity:1;
+    transform:none}
+}
+
+.product-card{
+  animation:nova-enter .4s both}
+
+.nav-link-icon,.account-link{
+  display:grid;
+  place-items:center;
+  text-decoration:none;
+  color:var(--ink);
+  font-size:25px;
+  position:relative;
+  width:34px;
+}
+
+.product-card{
+  position:relative;
+}
+
+.product-visual{
+  position:relative;
+  overflow:hidden;
+}
+.product-link{
+  display:block;
+}
+.product-name-link{
+  color:inherit;
+  text-decoration:none}
+.product-name-link:hover{
+  text-decoration:underline}
+.product-card .wish-btn{
+  z-index:2}
+.product-card .quick-add{
+  z-index:2;
+  right:12px;
+  left:12px;
+  bottom:12px;
+  border-radius:3px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  box-shadow:0 8px 20px #0003;
+  font-weight:700}
+.bag-plus{
+  font-size:18px;
+  line-height:1}
+
+.account-nav-link{
+  font-weight:700;
+  color:var(--orange)!important}
+
+@media(max-width:800px){
+
+  .navbar{
+    height:68px;
+    padding:0 5%}
+  .navbar nav{
+    display:none;
+    position:absolute;
+    top:68px;
+    right:0;
+    left:0;
+    background:#fff;
+    padding:20px;
+    flex-direction:column;
+    border-bottom:1px solid var(--line)}
+  .navbar nav.open{
+    display:flex}
+  .menu-btn{
+    display:block}
+  .hero{
+    grid-template-columns:1fr}
+  .hero-copy{
+    padding:65px 9% 45px;
+    order:1}
+  .hero-image{
+    min-height:330px;
+    order:0}
+  .hero h1{
+    font-size:53px}
+  .section{
+    padding:65px 5%}
+  .category-grid{
+    grid-template-columns:repeat(3,1fr)}
+  .product-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:15px}
+  .product-image{
+    height:235px}
+  .quick-add{
+    opacity:1;
+    transform:none;
+    font-size:11px}
+  .newsletter{
+    margin:0 5% 55px;
+    padding:34px 7%;
+    display:block}
+  .newsletter form{
+    width:100%;
+    margin-top:20px}
+  .section-heading h2,.newsletter h2{
+    font-size:25px}
+  .filters{
+    display:block}
+  .filters span{
+    display:none}
+  footer{
+    display:block}
+  footer p{
+    margin:15px 0}
+
+}
+
+@media(max-width:440px){
+  .category-grid{
+    grid-template-columns:repeat(2,1fr)}
+  .hero h1{
+    font-size:46px}
+  .icon-btn{
+    font-size:21px}
+  .product-image{
+    height:205px}
+  .product-info h3{
+    font-size:12px}
+}

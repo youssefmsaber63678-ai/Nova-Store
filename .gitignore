@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.local
+nova-backend/node_modules
+nova-backend/data/db.json
+nova-backend/data/db.json.tmp
